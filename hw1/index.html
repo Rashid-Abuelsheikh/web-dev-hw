@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create acount form</title>
+    <style>
+        form {
+            width: 350px;
+            margin: 20px auto;
+        }
+
+        input, select, button {
+            width: 100%;
+            padding: 6px;
+            margin-top: 4px;
+            margin-bottom: 12px;
+            box-sizing: border-box;
+        }
+
+        input[type="radio"], input[type="checkbox"] {
+            width: auto;
+        }
+
+        button {
+            background-color: #0d6efd;
+            color: white;
+            border: none;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <fieldset>
+            <legend>Create your account</legend>
+
+            <label for="fullname">Full name</label>
+            <input type="text" id="fullname" name="fullname" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required>
+
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone">
+
+            <label for="birthdate">Birth date</label>
+            <input type="date" id="birthdate" name="birthdate">
+
+            <label for="country">Country</label>
+            <select id="country" name="country">
+                <option value="">Choose a country</option>
+                <option value="jo">Jordan</option>
+                <option value="sa">Saudi Arabia</option>
+                <option value="eg">Egypt</option>
+            </select>
+
+            <label>Preferred contact</label><br>
+            <input type="radio" id="contact-email" name="contact" value="email">
+            <label for="contact-email">Email</label>
+            <input type="radio" id="contact-phone" name="contact" value="phone">
+            <label for="contact-phone">Phone</label><br>
+
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">I accept the terms</label><br>
+
+            <button type="submit">Create account</button>
+        </fieldset>
+    </form>
+</body>
+</html>
